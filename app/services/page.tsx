@@ -10,7 +10,8 @@ import { Reveal } from "@/components/site/reveal";
 import { CTABand } from "@/components/site/cta-band";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Services — custom software, SEO, and mobile apps",
+  title: "Cybromines Services — custom software, mobile apps and SEO",
+  titleAbsolute: true,
   description:
     "Beyond the platform: Cybromines builds custom software and mobile apps, and runs SEO programs that grow qualified organic traffic for enterprises.",
   path: "/services",

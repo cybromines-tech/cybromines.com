@@ -9,7 +9,8 @@ import { BlogListing } from "@/components/blog/blog-listing";
 import { CTABand } from "@/components/site/cta-band";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Blog — enterprise software, AI, and automation",
+  title: "Cybromines Blog — AI, automation and software",
+  titleAbsolute: true,
   description:
     "Practical writing on ERP, AI agents, WhatsApp CRM, and automation for GCC enterprises — from the team building Cybromines.",
   path: "/blog",

@@ -12,7 +12,7 @@ export const siteConfig = {
   // Trailing slash trimmed for consistent canonical/OG URLs.
   url: rawUrl.replace(/\/$/, ""),
   description:
-    "Cybromines is an AI-native software house. We build and integrate the systems your business runs on — ERP, CRM, POS, inventory, production, property, and queue management — all powered by AI agents.",
+    "Cybromines is an AI software solutions company. We build AI agents and automation, IoT solutions, custom software and mobile apps, and business systems like ERP and CRM.",
   tagline: "One AI-native partner for every system your business runs on",
   email: "hello@cybromines.com",
   salesEmail: "sales@cybromines.com",

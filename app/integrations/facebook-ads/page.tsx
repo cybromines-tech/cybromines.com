@@ -24,7 +24,8 @@ import { FAQAccordion } from "@/components/site/faq-accordion";
 import { CTABand } from "@/components/site/cta-band";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Facebook Ads integration & lead sync",
+  title: "Cybromines Facebook Ads Integration & Lead Sync",
+  titleAbsolute: true,
   description:
     "Sync Facebook and Instagram lead forms to your CRM in real time, send server-side conversions, build audiences, and trigger instant WhatsApp follow-up.",
   path: "/integrations/facebook-ads",

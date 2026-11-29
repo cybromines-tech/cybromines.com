@@ -54,8 +54,8 @@ export default function OgImage() {
             </span>
           </div>
           <div style={{ fontSize: "28px", color: "#A1A1AA", maxWidth: "900px" }}>
-            One platform for your ERP, fintech, and automation — built for GCC
-            enterprises.
+            AI agents and automation, IoT, custom software and apps, ERP and
+            CRM.
           </div>
         </div>
 
@@ -71,9 +71,9 @@ export default function OgImage() {
         >
           <div>cybromines.com</div>
           <div style={{ display: "flex", gap: "24px" }}>
-            <span>ERP</span>
             <span>AI Agents</span>
-            <span>WhatsApp CRM</span>
+            <span>IoT</span>
+            <span>Custom Software</span>
           </div>
         </div>
       </div>

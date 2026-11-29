@@ -13,7 +13,8 @@ import { AiBadge } from "@/components/site/ai-badge";
 import { CTABand } from "@/components/site/cta-band";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Solutions — every system your business runs on",
+  title: "Cybromines Solutions — every system your business runs on",
+  titleAbsolute: true,
   description:
     "Explore the Cybromines platform: ERP, CRM, POS, inventory, production, property, and queue management systems — each AI-native and built to integrate.",
   path: "/solutions",

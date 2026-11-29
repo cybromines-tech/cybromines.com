@@ -27,7 +27,8 @@ import { CTABand } from "@/components/site/cta-band";
 import { WhatsAppIcon } from "@/components/site/brand-icons";
 
 export const metadata: Metadata = buildMetadata({
-  title: "WhatsApp CRM & Business API integration",
+  title: "Cybromines WhatsApp CRM & Business API Integration",
+  titleAbsolute: true,
   description:
     "Turn WhatsApp into a sales engine: a shared team inbox, broadcasts, chatbots, and a CRM pipeline driven from conversations — on the official Cloud API.",
   path: "/integrations/whatsapp-crm",

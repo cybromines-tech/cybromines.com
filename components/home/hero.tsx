@@ -44,9 +44,9 @@ export function Hero() {
               {...rise(200)}
               className="hero-rise mt-6 max-w-xl text-lg leading-relaxed text-muted md:text-xl"
             >
-              Cybromines designs, builds, and integrates the software your operation
-              depends on — ERP, CRM, POS, inventory, production, property, and queue
-              systems — with autonomous AI agents working across all of it.
+              Cybromines builds AI agents and automation, IoT solutions, custom
+              software and mobile apps, and business systems like ERP and CRM — with
+              AI working across all of it.
             </p>
 
             <div {...rise(280)} className="hero-rise mt-8 flex flex-col gap-3 sm:flex-row">

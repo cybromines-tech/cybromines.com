@@ -15,10 +15,10 @@ import { BlogPreview } from "@/components/home/blog-preview";
 import { CTABand } from "@/components/site/cta-band";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Cybromines — AI-Native ERP, CRM & POS Software House",
+  title: "Cybromines | AI Software Solutions — AI Agents, IoT, Apps, ERP & CRM",
   titleAbsolute: true,
   description:
-    "Cybromines is an AI-native software house. We build and integrate ERP, CRM, POS, inventory, production, property, and queue systems — powered by AI agents.",
+    "Cybromines (Cybromines Private Limited) builds AI agents and automation, IoT solutions, custom software and mobile apps, and business systems like ERP and CRM.",
   path: "/",
 });
 

@@ -26,8 +26,8 @@ export function Footer() {
               <Logo />
             </Link>
             <p className="max-w-xs text-sm leading-relaxed text-muted">
-              An AI-native software house. We build and integrate every system
-              your business runs on — ERP, CRM, POS, and more — powered by AI.
+              AI software solutions. We build AI agents and automation, IoT
+              solutions, custom software, mobile apps, and ERP and CRM systems.
             </p>
             <form
               className="mt-1 flex max-w-sm items-center gap-2"

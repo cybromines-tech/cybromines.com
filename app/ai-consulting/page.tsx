@@ -27,7 +27,8 @@ import { CTABand } from "@/components/site/cta-band";
 import { Button } from "@/components/ui/button";
 
 export const metadata: Metadata = buildMetadata({
-  title: "AI Consulting — make your business AI-powered",
+  title: "Cybromines AI Consulting — make your business AI-powered",
+  titleAbsolute: true,
   description:
     "Cybromines is your AI partner: we find your highest-impact use cases, integrate the right AI tools into your existing stack, build agents and automations, and train your team to use them.",
   path: "/ai-consulting",
