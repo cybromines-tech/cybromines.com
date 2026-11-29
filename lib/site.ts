@@ -59,10 +59,11 @@ export const siteConfig = {
   social: {
     linkedin: "", // page not created yet
     x: "https://x.com/cybromines",
-    github: "",
+    github: "https://github.com/cybromines-tech",
     youtube: "",
     devto: "https://dev.to/cybromines",
     quora: "https://www.quora.com/profile/Cybromines",
+    facebook: "https://www.facebook.com/cybromines.tech",
   },
   // Default OG image is generated at build by app/opengraph-image.tsx.
   ogImage: "/opengraph-image",
