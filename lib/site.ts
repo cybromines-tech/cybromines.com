@@ -58,7 +58,7 @@ export const siteConfig = {
   // sameAs (dead sameAs links weaken the brand entity in Google).
   social: {
     linkedin: "", // page not created yet
-    x: "",
+    x: "https://x.com/cybromines",
     github: "",
     youtube: "",
     devto: "https://dev.to/cybromines",
