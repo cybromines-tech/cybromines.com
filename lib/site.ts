@@ -35,7 +35,7 @@ export const siteConfig = {
   googleSiteVerification: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION ?? "",
   bingSiteVerification: process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION ?? "",
   // E-E-A-T signals used in structured data — edit to your real values.
-  foundingYear: "2021",
+  foundingYear: "2022", // MCA incorporation year (CIN U72900KL2022PTC074360)
   /** Primary language(s) the business operates in. */
   availableLanguages: ["en", "ar"],
   /** Markets served — used in Service/Organization schema (international). */
@@ -54,11 +54,13 @@ export const siteConfig = {
     "WhatsApp Business API",
     "Custom software development",
   ],
+  // Only list profiles that exist. Empty string = hidden from footer and schema
+  // sameAs (dead sameAs links weaken the brand entity in Google).
   social: {
     linkedin: "https://www.linkedin.com/company/cybromines",
-    x: "https://x.com/cybromines",
-    github: "https://github.com/cybromines",
-    youtube: "https://www.youtube.com/@cybromines",
+    x: "",
+    github: "",
+    youtube: "",
   },
   // Default OG image is generated at build by app/opengraph-image.tsx.
   ogImage: "/opengraph-image",
