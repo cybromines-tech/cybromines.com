@@ -14,6 +14,7 @@ export function organizationSchema() {
     "@id": ORG_ID,
     name: siteConfig.name,
     legalName: siteConfig.legalName,
+    alternateName: [siteConfig.legalName, "Cybromines Pvt Ltd"],
     url: pageUrl("/"),
     logo: {
       "@type": "ImageObject",
@@ -54,12 +55,7 @@ export function organizationSchema() {
         availableLanguage: [...siteConfig.availableLanguages],
       },
     ],
-    sameAs: [
-      siteConfig.social.linkedin,
-      siteConfig.social.x,
-      siteConfig.social.github,
-      siteConfig.social.youtube,
-    ],
+    sameAs: Object.values(siteConfig.social).filter(Boolean),
   };
 }
 
@@ -99,12 +95,6 @@ export function softwareApplicationSchema(input: {
     applicationCategory: "BusinessApplication",
     operatingSystem: "Web, iOS, Android",
     inLanguage: "en",
-    offers: {
-      "@type": "Offer",
-      priceCurrency: "USD",
-      price: "0",
-      description: "Custom enterprise pricing — request a demo.",
-    },
     provider: orgRef,
     publisher: orgRef,
   };

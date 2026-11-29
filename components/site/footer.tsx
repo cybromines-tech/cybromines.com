@@ -11,7 +11,8 @@ const socials = [
   { label: "LinkedIn", href: siteConfig.social.linkedin, icon: LinkedinIcon },
   { label: "GitHub", href: siteConfig.social.github, icon: GithubIcon },
   { label: "YouTube", href: siteConfig.social.youtube, icon: YoutubeIcon },
-];
+  { label: "X (Twitter)", href: siteConfig.social.x, icon: XIcon },
+].filter((s) => s.href);
 
 export function Footer() {
   return (
@@ -94,15 +95,6 @@ export function Footer() {
                 <s.icon className="size-[18px]" />
               </a>
             ))}
-            <a
-              href={siteConfig.social.x}
-              aria-label="X (Twitter)"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex size-9 items-center justify-center rounded-btn border border-border bg-surface text-muted transition-colors hover:border-border-strong hover:text-foreground"
-            >
-              <XIcon className="size-[15px]" />
-            </a>
           </div>
         </div>
       </div>
