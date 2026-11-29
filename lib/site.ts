@@ -12,7 +12,7 @@ export const siteConfig = {
   // Trailing slash trimmed for consistent canonical/OG URLs.
   url: rawUrl.replace(/\/$/, ""),
   description:
-    "Cybromines is an AI-native software house. We build and integrate the systems your business runs on — ERP, CRM, POS, inventory, production, property, and queue management — all powered by AI agents.",
+    "Cybromines is an AI software solutions company. We build AI agents and automation, IoT solutions, custom software and mobile apps, and business systems like ERP and CRM.",
   tagline: "One AI-native partner for every system your business runs on",
   email: "hello@cybromines.com",
   salesEmail: "sales@cybromines.com",
@@ -57,10 +57,13 @@ export const siteConfig = {
   // Only list profiles that exist. Empty string = hidden from footer and schema
   // sameAs (dead sameAs links weaken the brand entity in Google).
   social: {
-    linkedin: "https://www.linkedin.com/company/cybromines",
-    x: "",
-    github: "",
+    linkedin: "", // page not created yet
+    x: "https://x.com/cybromines",
+    github: "https://github.com/cybromines-tech",
     youtube: "",
+    devto: "https://dev.to/cybromines",
+    quora: "https://www.quora.com/profile/Cybromines",
+    facebook: "https://www.facebook.com/cybromines.tech",
   },
   // Default OG image is generated at build by app/opengraph-image.tsx.
   ogImage: "/opengraph-image",

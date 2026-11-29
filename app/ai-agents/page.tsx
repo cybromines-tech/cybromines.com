@@ -31,7 +31,8 @@ import { AgentNetwork } from "@/components/site/agent-network";
 import { CTABand } from "@/components/site/cta-band";
 
 export const metadata: Metadata = buildMetadata({
-  title: "AI Agents — one AI layer across every system",
+  title: "Cybromines AI Agents — one AI layer across every system",
+  titleAbsolute: true,
   description:
     "Cybromines puts AI at the core of every system — agents that process documents, answer customers, move data, and flag anomalies inside your ERP, CRM, POS, and more.",
   path: "/ai-agents",

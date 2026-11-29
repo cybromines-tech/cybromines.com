@@ -35,7 +35,8 @@ import { CTABand } from "@/components/site/cta-band";
 import { Button } from "@/components/ui/button";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Email Agent — AI Lead Detection From Your Inbox",
+  title: "Cybromines Email Agent — AI Lead Detection From Your Inbox",
+  titleAbsolute: true,
   description:
     "Cybromines Email Agent (CEA) connects any inbox, uses AI to detect leads and important emails in real time, and delivers them straight to your CRM or webhook.",
   path: "/email-agent",
