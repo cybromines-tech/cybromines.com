@@ -57,10 +57,12 @@ export const siteConfig = {
   // Only list profiles that exist. Empty string = hidden from footer and schema
   // sameAs (dead sameAs links weaken the brand entity in Google).
   social: {
-    linkedin: "https://www.linkedin.com/company/cybromines",
+    linkedin: "", // page not created yet
     x: "",
     github: "",
     youtube: "",
+    devto: "https://dev.to/cybromines",
+    quora: "https://www.quora.com/profile/Cybromines",
   },
   // Default OG image is generated at build by app/opengraph-image.tsx.
   ogImage: "/opengraph-image",
