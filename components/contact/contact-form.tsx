@@ -133,7 +133,7 @@ export function ContactForm() {
           <Input id="email" type="email" placeholder="you@company.com" {...register("email")} />
         </Field>
         <Field label="Phone" htmlFor="phone" optional>
-          <Input id="phone" type="tel" placeholder="+971 …" {...register("phone")} />
+          <Input id="phone" type="tel" placeholder="+91 …" {...register("phone")} />
         </Field>
       </div>
 

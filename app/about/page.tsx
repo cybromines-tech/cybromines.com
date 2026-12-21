@@ -14,7 +14,7 @@ import { CTABand } from "@/components/site/cta-band";
 export const metadata: Metadata = buildMetadata({
   title: "About Cybromines",
   description:
-    "Cybromines builds AI-native enterprise software from Dubai — a modular ERP suite, autonomous agents, and the integrations that run operations across the GCC.",
+    "Cybromines builds AI-native enterprise software from Alappuzha, Kerala — a modular ERP suite, autonomous agents, and the integrations that run operations across India, the GCC, and beyond.",
   path: "/about",
 });
 
@@ -58,7 +58,7 @@ export default function AboutPage() {
       <PageHero
         eyebrow="About"
         title="We build the systems that run your business"
-        subtitle="Cybromines is an AI-native software house based in Dubai. We design, build, and integrate the full stack of systems ambitious companies run on — and put AI at the core of every one."
+        subtitle="Cybromines is an AI-native software house based in Alappuzha, Kerala. We design, build, and integrate the full stack of systems ambitious companies run on — and put AI at the core of every one."
         breadcrumbs={[
           { name: "Home", path: "/" },
           { name: "About", path: "/about" },
@@ -139,19 +139,21 @@ export default function AboutPage() {
                 <MapPin className="size-3.5 text-brand-bright" /> Headquarters
               </span>
               <h2 className="mt-4 text-[length:var(--text-section)] font-semibold leading-[1.1] tracking-tight">
-                Built in Dubai, for the region and beyond
+                Built in Kerala, for clients worldwide
               </h2>
               <p className="mt-4 max-w-lg text-base text-muted md:text-lg">
-                Our home in Downtown Dubai puts us at the centre of one of the
-                world&apos;s most ambitious business hubs — close to the enterprises
-                we serve and the regulations they navigate.
+                Our home in Alappuzha, Kerala gives us a deep engineering talent
+                pool and the focus to build carefully — for enterprises across
+                India, the GCC, and beyond.
               </p>
               <address className="mt-6 not-italic text-muted">
                 {siteConfig.address.line1}
                 <br />
                 {siteConfig.address.line2}
                 <br />
-                {siteConfig.address.city}, {siteConfig.address.country}
+                {siteConfig.address.city}, {siteConfig.address.state} - {siteConfig.address.postalCode}
+                <br />
+                {siteConfig.address.country}
               </address>
             </Reveal>
             <Reveal delay={1}>
@@ -180,7 +182,7 @@ export default function AboutPage() {
                     <span className="relative inline-flex size-4 rounded-full bg-accent-gradient" />
                   </span>
                   <span className="rounded-full border border-border bg-background/80 px-3 py-1 font-mono text-[11px] text-foreground backdrop-blur">
-                    Downtown Dubai · 25.20°N, 55.27°E
+                    Alappuzha · 9.50°N, 76.34°E
                   </span>
                 </div>
               </div>

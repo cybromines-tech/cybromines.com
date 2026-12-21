@@ -111,7 +111,8 @@ export default function PrivacyPage() {
               For any privacy questions or requests, email{" "}
               <a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a> or write to{" "}
               {siteConfig.legalName}, {siteConfig.address.line1}, {siteConfig.address.line2},{" "}
-              {siteConfig.address.city}, {siteConfig.address.country}.
+              {siteConfig.address.city}, {siteConfig.address.state} - {siteConfig.address.postalCode},{" "}
+              {siteConfig.address.country}.
             </p>
           ),
         },

@@ -2,8 +2,8 @@
 
 > Cybromines is an AI-native software house. We design, build, and integrate the
 > systems businesses run on — ERP, CRM, POS, inventory, production, property, and
-> queue management — and put AI agents to work across all of them. Based in Dubai,
-> serving enterprises across the GCC and internationally.
+> queue management — and put AI agents to work across all of them. Based in Alappuzha,
+> Kerala, India, serving enterprises across India, the GCC, and internationally.
 
 ## Solutions
 - [ERP System](https://cybromines.com/solutions/erp/): Trading, inventory, finance, HRM, and POS on one ledger, with GCC compliance.

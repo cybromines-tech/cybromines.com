@@ -33,7 +33,9 @@ export function organizationSchema() {
       "@type": "PostalAddress",
       streetAddress: `${siteConfig.address.line1}, ${siteConfig.address.line2}`,
       addressLocality: siteConfig.address.city,
-      addressCountry: "AE",
+      addressRegion: siteConfig.address.state,
+      postalCode: siteConfig.address.postalCode,
+      addressCountry: siteConfig.address.countryCode,
     },
     areaServed: siteConfig.areaServed.map((c) => ({
       "@type": "Country",

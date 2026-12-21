@@ -12,7 +12,7 @@ import { WhatsAppIcon } from "@/components/site/brand-icons";
 export const metadata: Metadata = buildMetadata({
   title: "Contact Cybromines",
   description:
-    "Talk to the Cybromines team about the ERP suite, AI agents, WhatsApp CRM, or a custom build. Based in Dubai, serving enterprises across the GCC.",
+    "Talk to the Cybromines team about the ERP suite, AI agents, WhatsApp CRM, or a custom build. Based in Alappuzha, Kerala, serving enterprises across India, the GCC, and beyond.",
   path: "/contact",
 });
 
@@ -99,7 +99,7 @@ export default function ContactPage() {
                 <span className="flex flex-col">
                   <span className="text-[13px] text-muted-subtle">Visit us</span>
                   <span className="font-medium text-foreground">
-                    {siteConfig.address.line2}, {siteConfig.address.city}
+                    {siteConfig.address.line1}, {siteConfig.address.line2}, {siteConfig.address.city}
                   </span>
                 </span>
               </div>
@@ -119,7 +119,7 @@ export default function ContactPage() {
                     <span className="relative inline-flex size-3.5 rounded-full bg-accent-gradient" />
                   </span>
                   <span className="rounded-full border border-border bg-background/80 px-2.5 py-1 font-mono text-[11px] text-foreground backdrop-blur">
-                    {siteConfig.address.line1}
+                    {siteConfig.address.city}, {siteConfig.address.state}
                   </span>
                 </div>
               </div>
